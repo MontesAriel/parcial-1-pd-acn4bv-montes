@@ -68,5 +68,30 @@ const filtrarLigas = () => {
 document.getElementById('search').addEventListener('keyup', filtrarLigas);
 document.getElementById('search-btn').addEventListener('click', filtrarLigas);
 
+// Manejo del formulario de contacto
+const form = document.getElementById('contact-form');
+const responseDiv = document.getElementById('form-response');
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+
+  const nombre = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const mensaje = document.getElementById('message').value;
+
+  // Guardar en localStorage
+  const contactos = JSON.parse(localStorage.getItem('contactos')) || [];
+  contactos.push({ nombre, email, mensaje, fecha: new Date().toISOString() });
+  localStorage.setItem('contactos', JSON.stringify(contactos));
+
+  // Mostrar mensaje de confirmación
+  responseDiv.textContent = '¡Gracias por tu mensaje! Nos pondremos en contacto pronto.';
+  responseDiv.style.color = 'green';
+
+  // Resetear formulario
+  form.reset();
+});
+
+
 // Ejecutar al cargar la página
 window.addEventListener('DOMContentLoaded', cargarLigas);

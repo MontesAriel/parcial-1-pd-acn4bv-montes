@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LigaPro - Gestiona tu liga amateur</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">LigaPro</div>
+    <ul class="nav-links">
+      <li><a href="#">Ligas</a></li>
+      <li><a href="#">Clubes</a></li>
+      <li><a href="#">Contacto</a></li>
+      <li><a href="#">Login / Registro</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Bienvenido a <span>LigaPro</span></h1>
+      <p>Gestioná tu liga amateur de forma simple y profesional</p>
+    </div>
+  </header>
+
+  <!-- BUSCADOR -->
+  <section class="search-section">
+    <h2>Buscá tu liga favorita</h2>
+    <input type="text" id="search" placeholder="Buscar liga..." />
+    <button id="search-btn">Buscar</button>
+  </section>
+
+  <!-- LISTADO DE LIGAS -->
+  <section class="ligas-section">
+    <h2>Ligas disponibles</h2>
+    <div id="ligas-container" class="ligas-container">
+      <!-- Aquí se inyectarán las ligas -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 LigaPro - Todos los derechos reservados</p>
+    <p>Contacto: info@ligapro.com</p>
+  </footer>
+
+  <script type="module" src="/js/main.js"></script>
+
+</body>
+</html>
